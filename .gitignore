@@ -3,3 +3,7 @@
 assets/originals/
 # Private notes (not deployed)
 TODO.md
+# Private business documents (not deployed)
+business/
+# Claude project instructions (private)
+CLAUDE.md
