@@ -101,7 +101,18 @@
       text-transform: uppercase;
       color: var(--muted);
     }
-    @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+    .follow {
+      margin-top: 34px;
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--brand); font-weight: 600; font-size: 0.98rem;
+      text-decoration: none;
+      padding: 8px 14px; border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+    .follow svg { width: 20px; height: 20px; }
+    .follow:hover { background: rgba(0, 76, 63, 0.08); }
+    .follow:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; } .follow { transition: none; } }
   </style>
 </head>
 <body>
@@ -110,6 +121,10 @@
     <h1>Pantry<span>Dak</span></h1>
     <p class="soon"><span class="dot" aria-hidden="true"></span>Launching soon</p>
     <p class="place">Liverpool</p>
+    <a class="follow" href="https://www.instagram.com/pantrydak.co.uk/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2.5h10A4.5 4.5 0 0 1 21.5 7v10a4.5 4.5 0 0 1-4.5 4.5H7A4.5 4.5 0 0 1 2.5 17V7A4.5 4.5 0 0 1 7 2.5Z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>
+      Follow us @pantrydak.co.uk
+    </a>
   </main>
 </body>
 </html>
